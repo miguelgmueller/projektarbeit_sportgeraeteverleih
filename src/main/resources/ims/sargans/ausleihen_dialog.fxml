@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox prefWidth="420.0" spacing="12.0" styleClass="dialog" stylesheets="@style.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ims.sargans.AusleihenDialogController">
+   <children>
+      <Label styleClass="dialog-titel" text="Gerät ausleihen" />
+      <HBox alignment="CENTER_LEFT" spacing="14.0" styleClass="karte">
+         <children>
+            <StackPane fx:id="boxBild" prefHeight="64.0" prefWidth="64.0" styleClass="bild-platzhalter-klein">
+               <children>
+                  <Label styleClass="bild-platzhalter-x" text="X" />
+               </children>
+            </StackPane>
+            <VBox spacing="4.0" HBox.hgrow="ALWAYS">
+               <children>
+                  <Label fx:id="lblName" styleClass="geraet-name" text="Ski Atomic 170 cm" />
+                  <Label fx:id="lblKategorie" styleClass="text-grau" text="Kategorie: Ski" />
+                  <Label fx:id="lblBeschreibung" text="Allround-Carvingski, inklusive Bindung" wrapText="true" />
+               </children>
+            </VBox>
+         </children>
+         <padding>
+            <Insets bottom="12.0" left="12.0" right="12.0" top="12.0" />
+         </padding>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" styleClass="dialog-zeile">
+         <children>
+            <Label styleClass="text-grau" text="Preis pro Tag" />
+            <Pane HBox.hgrow="ALWAYS" />
+            <Label fx:id="lblPreisProTag" styleClass="fett" text="CHF 25" />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" styleClass="dialog-zeile">
+         <children>
+            <Label styleClass="text-grau" text="Anzahl Tage" />
+            <Pane HBox.hgrow="ALWAYS" />
+            <TextField fx:id="txtTage" prefWidth="90.0" text="1" />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" styleClass="gesamtpreis-box">
+         <children>
+            <VBox spacing="2.0">
+               <children>
+                  <Label styleClass="text-klein" text="Gesamtpreis" />
+                  <Label fx:id="lblBerechnung" styleClass="text-grau" text="1 Tag × CHF 25" />
+               </children>
+            </VBox>
+            <Pane HBox.hgrow="ALWAYS" />
+            <Label fx:id="lblGesamtpreis" styleClass="gesamtpreis" text="CHF 25" />
+         </children>
+         <padding>
+            <Insets bottom="12.0" left="14.0" right="14.0" top="12.0" />
+         </padding>
+      </HBox>
+      <HBox alignment="CENTER_RIGHT" spacing="10.0">
+         <children>
+            <Button fx:id="btnAbbrechen" onAction="#handleAbbrechen" cancelButton="true" styleClass="button-sekundaer" text="Abbrechen" />
+            <Button fx:id="btnBestaetigen" onAction="#handleBestaetigen" defaultButton="true" styleClass="button-primaer" text="Bestätigen" />
+         </children>
+         <VBox.margin>
+            <Insets top="6.0" />
+         </VBox.margin>
+      </HBox>
+   </children>
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+</VBox>
