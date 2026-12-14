@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefHeight="600.0" prefWidth="900.0" styleClass="hintergrund" stylesheets="@style.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ims.sargans.HauptfensterController">
+   <top>
+      <HBox alignment="CENTER_LEFT" spacing="12.0" styleClass="kopfzeile" BorderPane.alignment="CENTER">
+         <children>
+            <Label styleClass="logo" text="S" />
+            <Label styleClass="titel" text="Geräteübersicht" />
+            <Pane HBox.hgrow="ALWAYS" />
+            <Label styleClass="avatar" text="B" />
+            <Label fx:id="lblBenutzer" styleClass="text-grau" text="benutzername" />
+            <Button fx:id="btnMeineAusleihen" onAction="#handleZuMeinenAusleihen" styleClass="button-sekundaer" text="Meine Ausleihen" />
+            <Button fx:id="btnAbmelden" onAction="#handleAbmelden" styleClass="button-text" text="Abmelden" />
+         </children>
+         <padding>
+            <Insets bottom="12.0" left="20.0" right="20.0" top="12.0" />
+         </padding>
+      </HBox>
+   </top>
+   <left>
+      <VBox prefWidth="160.0" spacing="4.0" styleClass="seitenleiste" BorderPane.alignment="CENTER">
+         <children>
+            <Label styleClass="abschnitt-titel" text="KATEGORIE">
+               <VBox.margin>
+                  <Insets bottom="4.0" />
+               </VBox.margin>
+            </Label>
+            <Button fx:id="btnAlle" prefWidth="136.0" onAction="#handleKategorie" styleClass="kategorie, kategorie-aktiv" text="Alle" />
+            <Button fx:id="btnSki" prefWidth="136.0" onAction="#handleKategorie" styleClass="kategorie" text="Ski" />
+            <Button fx:id="btnVelo" prefWidth="136.0" onAction="#handleKategorie" styleClass="kategorie" text="Velo" />
+            <Button fx:id="btnBallsport" prefWidth="136.0" onAction="#handleKategorie" styleClass="kategorie" text="Ballsport" />
+            <Button fx:id="btnTennis" prefWidth="136.0" onAction="#handleKategorie" styleClass="kategorie" text="Tennis" />
+         </children>
+         <padding>
+            <Insets bottom="16.0" left="12.0" right="12.0" top="16.0" />
+         </padding>
+      </VBox>
+   </left>
+   <center>
+      <VBox spacing="8.0" BorderPane.alignment="CENTER">
+         <children>
+            <ScrollPane fitToWidth="true" styleClass="liste" VBox.vgrow="ALWAYS">
+               <content>
+                  <VBox spacing="4.0">
+                     <children>
+                        <Button fx:id="btnGeraet1" prefWidth="434.0" onAction="#handleGeraet" styleClass="geraete-zeile, geraete-zeile-aktiv" text="Ski Atomic 170 cm  –  CHF 25  –  verfügbar" />
+                        <Button fx:id="btnGeraet2" prefWidth="434.0" onAction="#handleGeraet" styleClass="geraete-zeile" text="Mountainbike  –  CHF 30  –  ausgeliehen" />
+                        <Button fx:id="btnGeraet3" prefWidth="434.0" onAction="#handleGeraet" styleClass="geraete-zeile" text="Fussball  –  CHF 3  –  verfügbar" />
+                        <Button fx:id="btnGeraet4" prefWidth="434.0" onAction="#handleGeraet" styleClass="geraete-zeile" text="Tennisschläger  –  CHF 8  –  verfügbar" />
+                        <Button fx:id="btnGeraet5" prefWidth="434.0" onAction="#handleGeraet" styleClass="geraete-zeile" text="Snowboard 155 cm  –  CHF 28  –  verfügbar" />
+                        <Button fx:id="btnGeraet6" prefWidth="434.0" onAction="#handleGeraet" styleClass="geraete-zeile" text="Rennvelo  –  CHF 35  –  ausgeliehen" />
+                     </children>
+                  </VBox>
+               </content>
+            </ScrollPane>
+         </children>
+         <padding>
+            <Insets bottom="16.0" left="16.0" right="16.0" top="16.0" />
+         </padding>
+      </VBox>
+   </center>
+   <right>
+      <VBox prefWidth="260.0" spacing="8.0" styleClass="details" BorderPane.alignment="CENTER">
+         <children>
+            <Label styleClass="abschnitt-titel" text="DETAILS" />
+            <StackPane fx:id="boxBild" prefHeight="120.0" prefWidth="228.0" styleClass="bild-platzhalter">
+               <children>
+                  <Label styleClass="bild-platzhalter-x" text="X" />
+               </children>
+            </StackPane>
+            <Label fx:id="lblName" styleClass="geraet-name" text="Ski Atomic 170 cm" wrapText="true" />
+            <Label fx:id="lblKategorie" styleClass="badge-kategorie" text="Ski" />
+            <Label fx:id="lblBeschreibung" styleClass="beschreibung" text="Allround-Carvingski für die Piste, Länge 170 cm, inklusive Bindung. Geeignet für Anfänger und Fortgeschrittene." wrapText="true" />
+            <Pane VBox.vgrow="ALWAYS" />
+            <HBox alignment="BOTTOM_LEFT" styleClass="preiszeile">
+               <children>
+                  <VBox spacing="2.0">
+                     <children>
+                        <Label styleClass="text-klein" text="Preis pro Tag" />
+                        <Label fx:id="lblPreis" styleClass="preis" text="CHF 25" />
+                     </children>
+                  </VBox>
+                  <Pane HBox.hgrow="ALWAYS" />
+                  <Label fx:id="lblStatus" styleClass="badge-verfuegbar" text="verfügbar" />
+               </children>
+               <padding>
+                  <Insets top="10.0" />
+               </padding>
+            </HBox>
+            <Label fx:id="lblHinweis" styleClass="fehlermeldung" text="Bitte zuerst ein Gerät auswählen" visible="false" wrapText="true" />
+            <Button fx:id="btnAusleihen" onAction="#handleAusleihen" prefWidth="228.0" styleClass="button-primaer" text="Ausleihen" />
+         </children>
+         <padding>
+            <Insets bottom="16.0" left="16.0" right="16.0" top="16.0" />
+         </padding>
+      </VBox>
+   </right>
+</BorderPane>

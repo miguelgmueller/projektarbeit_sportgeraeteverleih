@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefHeight="600.0" prefWidth="900.0" styleClass="hintergrund" stylesheets="@style.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ims.sargans.MeineAusleihenController">
+   <top>
+      <HBox alignment="CENTER_LEFT" spacing="12.0" styleClass="kopfzeile" BorderPane.alignment="CENTER">
+         <children>
+            <Label styleClass="logo" text="S" />
+            <Label styleClass="titel" text="Meine Ausleihen" />
+            <Pane HBox.hgrow="ALWAYS" />
+            <Label styleClass="avatar" text="B" />
+            <Label fx:id="lblBenutzer" styleClass="text-grau" text="benutzername" />
+         </children>
+         <padding>
+            <Insets bottom="12.0" left="20.0" right="20.0" top="12.0" />
+         </padding>
+      </HBox>
+   </top>
+   <center>
+      <VBox alignment="TOP_CENTER" spacing="12.0" BorderPane.alignment="CENTER">
+         <children>
+            <ScrollPane fitToWidth="true" styleClass="liste" VBox.vgrow="ALWAYS">
+               <content>
+                  <VBox spacing="4.0">
+                     <children>
+                        <Button fx:id="btnAusleihe1" prefWidth="854.0" onAction="#handleAusleihe" styleClass="geraete-zeile, geraete-zeile-aktiv" text="Ski Atomic 170 cm  –  21.11.2026  –  25.11.2026  –  CHF 100" />
+                        <Button fx:id="btnAusleihe2" prefWidth="854.0" onAction="#handleAusleihe" styleClass="geraete-zeile" text="Fussball  –  18.11.2026  –  20.11.2026  –  CHF 6" />
+                     </children>
+                  </VBox>
+               </content>
+            </ScrollPane>
+            <Label fx:id="lblKeineAusleihen" styleClass="hinweis-leer" text="Du hast zurzeit keine Ausleihen." visible="false" />
+         </children>
+         <padding>
+            <Insets bottom="12.0" left="16.0" right="16.0" top="16.0" />
+         </padding>
+      </VBox>
+   </center>
+   <bottom>
+      <HBox alignment="CENTER_LEFT" spacing="10.0" styleClass="fusszeile" BorderPane.alignment="CENTER">
+         <children>
+            <StackPane prefHeight="32.0" prefWidth="32.0" styleClass="bild-platzhalter-klein">
+               <children>
+                  <Label styleClass="bild-platzhalter-x-klein" text="X" />
+               </children>
+            </StackPane>
+            <Label styleClass="text-grau" text="Ausgewählt:" />
+            <Label fx:id="lblAusgewaehlt" styleClass="fett" text="Ski Atomic 170 cm" />
+            <Pane HBox.hgrow="ALWAYS" />
+            <Button fx:id="btnZurueckgeben" onAction="#handleZurueckgeben" styleClass="button-primaer" text="Zurückgeben" />
+            <Button fx:id="btnZurueck" onAction="#handleZurueckZurUebersicht" styleClass="button-sekundaer" text="Zurück zur Übersicht" />
+         </children>
+         <padding>
+            <Insets bottom="12.0" left="16.0" right="16.0" top="12.0" />
+         </padding>
+      </HBox>
+   </bottom>
+</BorderPane>

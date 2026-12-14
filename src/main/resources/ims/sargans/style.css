@@ -1,0 +1,346 @@
+Label {
+    -fx-text-fill: #111827;
+}
+
+TextField, PasswordField {
+    -fx-background-color: white;
+    -fx-border-color: #d1d5e6;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 8 10 8 10;
+}
+
+TextField:focused, PasswordField:focused {
+    -fx-border-color: #4f46e5;
+}
+
+.hintergrund {
+    -fx-background-color: white;
+}
+
+.titel {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.ueberschrift {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.text-grau {
+    -fx-text-fill: #6b7280;
+}
+
+.text-klein {
+    -fx-font-size: 11px;
+    -fx-text-fill: #6b7280;
+}
+
+.fett {
+    -fx-font-weight: bold;
+}
+
+.abschnitt-titel {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #6b7280;
+}
+
+.feld-titel {
+    -fx-font-weight: bold;
+}
+
+.logo {
+    -fx-background-color: #4f46e5;
+    -fx-background-radius: 6;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+    -fx-min-width: 30px;
+    -fx-min-height: 30px;
+}
+
+.avatar {
+    -fx-background-color: #eef0ff;
+    -fx-background-radius: 14;
+    -fx-text-fill: #4f46e5;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+    -fx-min-width: 26px;
+    -fx-min-height: 26px;
+}
+
+.fehlermeldung {
+    -fx-background-color: #fef0f0;
+    -fx-border-color: #f5c2c2;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-text-fill: #b91c1c;
+    -fx-padding: 8 10 8 10;
+}
+
+.button {
+    -fx-cursor: hand;
+    -fx-padding: 8 16 8 16;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-font-weight: bold;
+}
+
+.button-primaer, .button-primaer:focused {
+    -fx-background-color: #4f46e5;
+    -fx-text-fill: white;
+}
+
+.button-primaer:hover {
+    -fx-background-color: #4338ca;
+}
+
+.button-primaer:pressed {
+    -fx-background-color: #3730a3;
+}
+
+.button-sekundaer, .button-sekundaer:focused {
+    -fx-background-color: white;
+    -fx-border-color: #c9ccd4;
+    -fx-text-fill: #111827;
+}
+
+.button-sekundaer:hover {
+    -fx-background-color: #f8f9fc;
+}
+
+.button-text, .button-text:focused {
+    -fx-background-color: transparent;
+    -fx-text-fill: #374151;
+}
+
+.button-text:hover {
+    -fx-background-color: #f1f2f5;
+}
+
+.button-link, .button-link:focused {
+    -fx-background-color: transparent;
+    -fx-text-fill: #4f46e5;
+    -fx-font-weight: normal;
+    -fx-padding: 4 0 4 0;
+}
+
+.button-link:hover {
+    -fx-underline: true;
+}
+
+.login-farbflaeche {
+    -fx-background-color: linear-gradient(to bottom right, #4f46e5, #7c3aed);
+}
+
+.logo-gross {
+    -fx-background-color: #7a73ec;
+    -fx-background-radius: 8;
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+    -fx-min-width: 40px;
+    -fx-min-height: 40px;
+}
+
+.login-titel {
+    -fx-text-fill: white;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.login-untertitel {
+    -fx-text-fill: #e0dcff;
+}
+
+.login-formularseite {
+    -fx-background-color: white;
+}
+
+.kopfzeile {
+    -fx-background-color: white;
+    -fx-border-color: transparent transparent #e5e7eb transparent;
+}
+
+.seitenleiste {
+    -fx-background-color: #fafbff;
+    -fx-border-color: transparent #e5e7eb transparent transparent;
+}
+
+.kategorie, .kategorie:focused {
+    -fx-background-color: transparent;
+    -fx-text-fill: #374151;
+    -fx-font-weight: normal;
+    -fx-alignment: center-left;
+    -fx-padding: 8 10 8 10;
+}
+
+.kategorie:hover {
+    -fx-background-color: #f1f2f5;
+}
+
+.kategorie-aktiv, .kategorie-aktiv:focused {
+    -fx-background-color: #eef0ff;
+    -fx-text-fill: #4f46e5;
+    -fx-font-weight: bold;
+}
+
+.details {
+    -fx-background-color: #f8f9fc;
+    -fx-border-color: transparent transparent transparent #e5e7eb;
+}
+
+.geraet-name {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.beschreibung {
+    -fx-text-fill: #4b5563;
+}
+
+.preiszeile {
+    -fx-border-color: #e5e7eb transparent transparent transparent;
+}
+
+.preis {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.fusszeile {
+    -fx-background-color: white;
+    -fx-border-color: #e5e7eb transparent transparent transparent;
+}
+
+.badge-kategorie {
+    -fx-background-color: #eef0ff;
+    -fx-background-radius: 4;
+    -fx-text-fill: #4f46e5;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 2 8 2 8;
+}
+
+.badge-verfuegbar {
+    -fx-background-color: #e8f7ee;
+    -fx-background-radius: 4;
+    -fx-text-fill: #15803d;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 3 8 3 8;
+}
+
+.badge-ausgeliehen {
+    -fx-background-color: #fff1e6;
+    -fx-background-radius: 4;
+    -fx-text-fill: #c2410c;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 3 8 3 8;
+}
+
+.liste {
+    -fx-background-color: transparent;
+    -fx-border-color: #e5e7eb;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 6;
+}
+
+.liste .viewport, .liste .scroll-pane {
+    -fx-background-color: white;
+}
+
+.geraete-zeile, .geraete-zeile:focused {
+    -fx-background-color: white;
+    -fx-text-fill: #111827;
+    -fx-font-weight: normal;
+    -fx-alignment: center-left;
+    -fx-padding: 10 12 10 12;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: transparent;
+}
+
+.geraete-zeile:hover {
+    -fx-background-color: #f8f9fc;
+}
+
+.geraete-zeile-aktiv, .geraete-zeile-aktiv:focused {
+    -fx-background-color: #eef0ff;
+    -fx-text-fill: #111827;
+    -fx-border-color: #c7cbf7;
+}
+
+.bild-platzhalter {
+    -fx-background-color: #f1f2f5;
+    -fx-border-color: #c9ccd4;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+}
+
+.bild-platzhalter-klein {
+    -fx-background-color: #f1f2f5;
+    -fx-border-color: #c9ccd4;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-min-width: 32;
+    -fx-min-height: 32;
+}
+
+.bild-platzhalter-x {
+    -fx-text-fill: #8b909c;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.bild-platzhalter-x-klein {
+    -fx-text-fill: #8b909c;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.hinweis-leer {
+    -fx-border-color: #c9ccd4;
+    -fx-border-style: dashed;
+    -fx-border-radius: 6;
+    -fx-padding: 14 28 14 28;
+    -fx-text-fill: #4b5563;
+}
+
+.dialog {
+    -fx-background-color: white;
+}
+
+.dialog-titel {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.karte {
+    -fx-background-color: #fafbff;
+    -fx-border-color: #e5e7eb;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.dialog-zeile {
+    -fx-padding: 6 0 6 0;
+    -fx-border-color: transparent transparent #f1f2f5 transparent;
+}
+
+.gesamtpreis-box {
+    -fx-background-color: #eef0ff;
+    -fx-background-radius: 8;
+}
+
+.gesamtpreis {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4f46e5;
+}
